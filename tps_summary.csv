@@ -1,0 +1,3 @@
+Scenario,Compromised,Detected,Contained,R_like,Avg_Dwell_hrs,Business_Impact
+Baseline,45,43,41,1.0,5.86,126.2
+ZeroTrust,13,13,13,1.0,3.56,36.19
